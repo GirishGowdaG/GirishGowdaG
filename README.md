@@ -20,16 +20,16 @@
 
 ### 🚀 What I Build
 
-My projects start with questions like “Why are customers unhappy with delivery?” and “How much power will these solar panels generate tomorrow?”
+I build tools for fleet monitoring, virtual try-on, and real-time signal recognition.
 
 | Project | What it does |
 |---|---|
-| 🛒 **[Olist Marketplace Analytics](https://github.com/GirishGowdaG/olist-marketplace-analytics)** | Pairs delivery data with Portuguese customer reviews to explore buyer satisfaction. |
-| 📈 **[Superstore Sales Analytics](https://github.com/GirishGowdaG/superstore-sales-analytics)** | Tracks sales and profit across products and regions in Power BI. |
-| ☀️ **[SunCast](https://github.com/GirishGowdaG/Suncast)** | Uses weather data to forecast the next day’s solar output. |
-| 🤖 **[Retail Operations Copilot](https://github.com/GirishGowdaG/retail-operations-copilot)** | Answers questions using SQL queries and document search on simulated retail data. |
+| 🚗 **[AutoCareIntelligence](https://github.com/GirishGowdaG/AutoCareIntelligence)** | Turns simulated vehicle data into fleet dashboards and maintenance alerts in Databricks. |
+| 👗 **[StyleGPT](https://github.com/GirishGowdaG/StyleGPT)** · Team project 🔒 | Uses AI to help shoppers try on outfits virtually. The code is private. |
+| 🚩 **[Semophore_Detection](https://github.com/GirishGowdaG/Semophore_Detection)** | Tracks arm positions with MediaPipe and OpenCV to decode semaphore signals into letters in real time. |
+| &nbsp; | &nbsp; |
 
-**Olist in numbers** · 99,441 orders · 42,370 written reviews · 5 dashboard pages
+**AutoCare in numbers** · 400 simulated vehicles · 114,764 sensor readings
 
 ---
 
