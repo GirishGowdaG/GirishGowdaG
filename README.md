@@ -25,7 +25,7 @@ I build tools for fleet monitoring, virtual try-on, and real-time signal recogni
 | Project | What it does |
 |---|---|
 | 🚗 **[AutoCareIntelligence](https://github.com/GirishGowdaG/AutoCareIntelligence)** | Turns simulated vehicle data into fleet dashboards and maintenance alerts in Databricks. |
-| 👗 **[StyleGPT](https://github.com/GirishGowdaG/StyleGPT)** Team project | Uses AI to help shoppers try on outfits virtually. The code is private. |
+| 👗 **[StyleGPT](https://github.com/GirishGowdaG/StyleGPT)**  Team project | Uses AI to help shoppers try on outfits virtually. The code is private. |
 | 🚩 **[Semophore_Detection](https://github.com/GirishGowdaG/Semophore_Detection)** | Tracks arm positions with MediaPipe and OpenCV to decode semaphore signals into letters in real time. |
 | &nbsp; | &nbsp; |
 
